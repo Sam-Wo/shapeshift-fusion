@@ -6,6 +6,8 @@ similarity structure?
 
 [![ci](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
 
+![Visual abstract: four nested models, what each assay adds, and the null result](figures/visual_abstract.svg)
+
 ## Headline: a pre-registered null
 
 **No. The pre-registered primary test fails on every condition.**
